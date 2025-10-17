@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,400,700">
@@ -15,47 +15,47 @@
   <main class="main">
     <section class="add">
       <h3 class="add__title title">Add Item</h3>
-      <div class="task-row-wrapper">
-        <input class="add__new-task" id="new-task" type="text">
-        <button class="add__btn">Add</button>
+      <div class="add__wrapper">
+        <input class="add__input" id="new-task" type="text">
+        <button class="add__btn btn-add" id="btn-add">Add</button>
       </div>
     </section>
     <section class="todo">
       <h3 class="todo__title title">Todo</h3>
       <ul class="todo__list" id="incomplete-tasks">
         <li class="todo__item">
-          <input class="checkbox" type="checkbox">
-          <label class="label">Pay Bills</label>
-          <input type="text" class="task">
-          <button class="edit">Edit</button>
-          <button class="delete">
-            <img class="delete-img" src="./remove.svg" alt="remove">
+          <input class="todo__checkbox checkbox" type="checkbox">
+          <label class="todo__label label" for="todo-input-1">Pay Bills</label>
+          <input class="todo__input-text input-text" type="text" id="todo-input-1">
+          <button class="todo__btn btn-edit">Edit</button>
+          <button class="todo__btn btn-delete">
+            <img class="todo__img img-delete" src="./remove.svg" alt="remove">
           </button>
         </li>
         <li class="todo__item edit-mode">
-          <input class="checkbox" type="checkbox">
-          <label class="label">Go Shopping</label>
-          <input type="text" value="Go Shopping" class="task">
-          <button class="edit">Save</button>
-          <button class="delete">
-            <img class="delete-img" src="./remove.svg" alt="remove">
+          <input class="todo__checkbox checkbox" type="checkbox">
+          <label class="todo__label label" for="todo-input-2">Go Shopping</label>
+          <input class="todo__input-text input-text" type="text" id="todo-input-2" value="Go Shopping">
+          <button class="todo__btn btn-edit">Save</button>
+          <button class="todo__btn btn-delete">
+            <img class="todo__img img-delete" src="./remove.svg" alt="remove">
           </button>
         </li>
       </ul>
     </section>
     <section class="completed">
-      <h3 class="completed__title title">Completed</h3cla>
-        <ul class="completed__list" id="completed-tasks">
-          <li class="completed__item">
-            <input class="checkbox" type="checkbox" checked>
-            <label class="label">See the Doctor</label>
-            <input type="text" class="task">
-            <button class="edit">Edit</button>
-            <button class="delete">
-              <img class="delete-img" src="./remove.svg" alt="remove">
-            </button>
-          </li>
-        </ul>
+      <h3 class="completed__title title">Completed</h3>
+      <ul class="completed__list" id="completed-tasks">
+        <li class="completed__item">
+          <input class="completed__checkbox checkbox" type="checkbox" checked>
+          <label class="completed__label label" for="completed-input">See the Doctor</label>
+          <input class="completed__input-text input-text" type="text" id="completed-input">
+          <button class="completed__btn btn-edit">Edit</button>
+          <button class="completed__delete btn-delete">
+            <img class="completed__img img-delete" src="./remove.svg" alt="remove">
+          </button>
+        </li>
+      </ul>
     </section>
   </main>
   <script src="app.js"></script>
